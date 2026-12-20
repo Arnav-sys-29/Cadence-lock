@@ -3,8 +3,7 @@
 **Script Wars 2026 · Task 01 (`cadence-lock`)**  
 Pure Vanilla HTML, CSS, and JavaScript implementation of a biometric-style keystroke dynamics authenticator that verifies users by both **what** passphrase they type and the **exact inter-keystroke timing rhythm**.
 
-> **Live Demo:** Enable GitHub Pages (`Settings → Pages → Deploy from branch: main / (root)`) or import this repository into Vercel.
-
+> **Live Demo:** https://github.com/Arnav-sys-29/GateCraft.git
 ---
 
 ## Screenshots
